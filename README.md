@@ -1,18 +1,38 @@
-# 💫 About Me:
-Computer Science student who enjoys building things and learning how they work.<br>Interested in machine learning, data science, and software development.<br>Always learning, experimenting, and improving through projects.
+# Hi, I'm Arjun Pramod Yadhav
 
+**Aspiring Data Scientist | Machine Learning | AWS Cloud**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/arju__ydv) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/arjun-promod-yadhav) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arjunyadhav999@gmail.com) 
+Computer Science student based in Kasaragod, Kerala, India. I enjoy exploring data, building practical applications and learning how machine learning systems work.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=arjunyadhav&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=arjunyadhav&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=arjunyadhav&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Portfolio](https://arjunyadhav.github.io/) · [GitHub](https://github.com/arjunyadhav) · [LinkedIn](https://linkedin.com/in/arjun-pramod-yadhav-765629370) · [Email](mailto:arjunyadhav999@gmail.com)
 
----
-[![](https://visitcount.itsvg.in/api?id=arjunyadhav&icon=0&color=0)](https://visitcount.itsvg.in)
+## Technical focus
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0284C7) ![NLP](https://img.shields.io/badge/NLP-0F766E)
+
+Data preprocessing • Text classification • Model evaluation • Predictive analytics • Cloud fundamentals
+
+## Certifications
+
+- AWS Certified Machine Learning Engineer – Associate (MLA-C01)
+- AWS Certified Cloud Practitioner (CLF-C02)
+- Completed Data Science and Data Engineering course
+
+## Selected work
+
+| Project | Focus |
+|---|---|
+| Stock Market Prediction | Predictive analytics |
+| Women's Period Tracker | Application development |
+| NLP Text Classification | Team lead; preprocessing, classification and evaluation |
+| [Disease Prediction](https://github.com/arjunyadhav/Disease-prediction) | Public project repository |
+
+[Explore my repositories](https://github.com/arjunyadhav?tab=repositories)
+
+## GitHub activity
+
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=arjunyadhav&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arjunyadhav&layout=compact&theme=github_dark&hide_border=true)
+
+Open to learning, collaboration and entry-level data science opportunities.
